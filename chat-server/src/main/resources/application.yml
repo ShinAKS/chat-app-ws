@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: chat-server
+
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/chatapp}
+    username: ${SPRING_DATASOURCE_USERNAME:chatapp}
+    password: ${SPRING_DATASOURCE_PASSWORD:chatapp}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    open-in-view: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        jdbc:
+          time_zone: UTC
+
+logging:
+  level:
+    com.chatapp: DEBUG
+    org.springframework.web.socket: DEBUG

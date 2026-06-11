@@ -1,0 +1,23 @@
+# Maven
+chat-server/target/
+chat-server/.mvn/
+*.class
+
+# Node
+chat-client/node_modules/
+chat-client/dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# Env / secrets
+.env
+*.env
+
+# Docker volumes (local only)
+postgres_data/
